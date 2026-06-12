@@ -1,0 +1,34 @@
+{
+  "name": "@salievvm/claude-skills",
+  "version": "0.1.0",
+  "description": "Custom Claude Code skills & agents (SA analysis family, design-presentation, create-ic-task) plus their shared kits. Installs into ~/.claude.",
+  "type": "module",
+  "bin": {
+    "claude-skills": "bin/install.mjs"
+  },
+  "scripts": {
+    "install:claude": "node bin/install.mjs",
+    "list": "node bin/install.mjs list"
+  },
+  "files": [
+    "bin/",
+    ".claude/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills",
+    "agents",
+    "system-analysis"
+  ],
+  "license": "MIT",
+  "author": "salievvm",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salievvm/skills.git"
+  }
+}
